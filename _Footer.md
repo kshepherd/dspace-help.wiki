@@ -1,1 +1,1 @@
--- kim's unofficial DSpace help wiki, Licence: BSD-3 --
+Kim's unofficial DSpace help wiki, Licence: BSD-3
