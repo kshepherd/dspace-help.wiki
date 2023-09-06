@@ -11,7 +11,7 @@ Some lists of tips, notes, links related to upgrading a DSpace repository to 7.x
 * _Other changes_: A good opportunity to introduce other big changes? Or a trap to bog down a migration project?
 * _Entities_: transform/implement as part of migration?
 
-## Wiki links
+## Official Wiki links
 
 * [Official DSpace 7 documentation](https://wiki.lyrasis.org/display/DSDOC7x) includes upgrade advice and instructions, some troubleshooting FAQ
 * On the wiki a page called [DSpace 7 UI Optimization Analysis](https://wiki.lyrasis.org/display/DSPACE/DSpace+7+UI+Optimization+Analysis) covers optimisation findings so far. They should be integrated with main documentation but it is a good page to watch
