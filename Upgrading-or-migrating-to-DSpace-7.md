@@ -28,6 +28,7 @@ Some lists of tips, notes, links related to upgrading a DSpace repository to 7.x
 
 A short list of a few example IRs to get an idea of theme variance, feature variance, performance and content presentation, etc
 
+* https://openrepository.aut.ac.nz
 * https://scholar.sun.ac.za
 * https://depositonce.tu-berlin.de
 * https://irf.fhnw.ch
