@@ -21,8 +21,6 @@ Some lists of tips, notes, links related to upgrading a DSpace repository to 7.x
 * [Adopting the DSpace 7 platform: challenges, gaps, problematics, and solution formulas from real migration experiences](https://zenodo.org/record/8075512) by 4science covers some lessons learned from various migrations and implementations
 * [Update to DSpace 7](https://zenodo.org/record/8074863) is a workshop from Stellenbosch University that covered basic upgrades
 * The [DSpace 8 release status page](https://wiki.lyrasis.org/display/DSPACE/DSpace+Release+8.0+Status) covers priorities, timelines, and status of the upcoming 8.0 major release. No more features will be introduced for DSpace 7, only bugfixes and improvements.
-* [An update on DSpace CRIS, the state of the art tool for Research & Information management](https://zenodo.org/record/8091577) covers DSpace CRIS 7 -- **not** the same as DSpace 7 but shares a large common code base and continues to merge closer. It aims to be both repository and CRIS.
-* [Modeling Digital Cultural Landscapes with DSpace](https://zenodo.org/record/8091676) introduces DSpace GLAM 7, which, similar to DSpace CRIS 7, extends/diverges from a common code base to provide a single platform focused on GLAM solutions
 * [dspace-rest-client: A Python REST client library for DSpace 7](https://zenodo.org/record/8091637) shows my python rest client which might help with some upgrades or migrations, if python integration/tools are a good fit
 * ...an [Open Repositories 2023 zenodo search](https://zenodo.org/search?page=1&size=20&q="DSpace%207"&keywords=OR2023) should find all relevant papers from OR2023
 
