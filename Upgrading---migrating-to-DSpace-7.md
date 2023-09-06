@@ -26,7 +26,7 @@ Some lists of tips, notes, links related to upgrading a DSpace repository to 7.x
 * [dspace-rest-client: A Python REST client library for DSpace 7](https://zenodo.org/record/8091637) shows my python rest client which might help with some upgrades or migrations, if python integration/tools are a good fit
 * ...an [Open Repositories 2023 zenodo search](https://zenodo.org/search?page=1&size=20&q="DSpace%207"&keywords=OR2023) should find all relevant papers from OR2023
 
-Live DSpace 7.x repositories:
+## Live DSpace 7.x repositories:
 
 A short list of a few example IRs to get an idea of theme variance, feature variance, performance and content presentation, etc
 
